@@ -8,6 +8,7 @@ public class DatabaseBackupApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(DatabaseBackupApplication.class, args);
+
 	}
 
 }

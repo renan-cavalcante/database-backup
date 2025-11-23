@@ -39,15 +39,25 @@
   <component name="DBNavigator.Project.DatabaseSessionManager">
     <connection id="1be0690e-5650-4fb1-931d-68f4d2b81d82" />
   </component>
+  <component name="DBNavigator.Project.DatasetFilterManager">
+    <filter-actions connection-id="1be0690e-5650-4fb1-931d-68f4d2b81d82" dataset="public.servidor" active-filter-id="" />
+  </component>
   <component name="DBNavigator.Project.ExecutionManager">
     <retain-sticky-names value="false" />
   </component>
   <component name="DBNavigator.Project.FileConnectionMappingManager">
+    <mapping file-url="file://$APPLICATION_CONFIG_DIR$/scratches/scratch.sql" connection-id="1be0690e-5650-4fb1-931d-68f4d2b81d82" session-id="MAIN" current-schema="public" />
     <mapping file-url="file://$APPLICATION_CONFIG_DIR$/scratches" connection-id="1be0690e-5650-4fb1-931d-68f4d2b81d82" session-id="MAIN" current-schema="public" />
+    <mapping file-url="file://$PROJECT_DIR$/src/main/resources/db/migration/V01__create_tables_init.sql" connection-id="1be0690e-5650-4fb1-931d-68f4d2b81d82" session-id="MAIN" current-schema="public" />
   </component>
   <component name="DBNavigator.Project.ObjectQuickFilterManager">
     <last-used-operator value="EQUAL" />
     <filters />
+  </component>
+  <component name="DBNavigator.Project.ScriptExecutionManager" clear-outputs="true">
+    <recently-used-interfaces>
+      <mapping database-type="POSTGRES" interface-id="DEFAULT" />
+    </recently-used-interfaces>
   </component>
   <component name="DBNavigator.Project.Settings">
     <connections>

@@ -50,7 +50,7 @@ CREATE TABLE IF NOT EXISTS banco (
     tipo_backup tipo_backup NOT NULL,
     horario_backup time NOT NULL,
     dias_backup varchar(16) NOT NULL,
-    configuracao_id integer not null,
+   -- configuracao_id integer not null,
     created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT fk_servidor
@@ -81,7 +81,6 @@ CREATE TABLE IF NOT EXISTS usuario (
     id BIGSERIAL PRIMARY KEY,
     username VARCHAR(50) NOT NULL UNIQUE,
     password VARCHAR(255) NOT NULL,
-    role VARCHAR(50) NOT NULL,
     created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );

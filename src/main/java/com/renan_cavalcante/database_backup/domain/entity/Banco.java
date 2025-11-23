@@ -38,4 +38,11 @@ public class Banco {
 
     @OneToMany(mappedBy = "banco")
     private List<ConfiguracaoArmazenamento> configuracoes;
+
+    public String getTipoBancoBackup() {
+        return servidor.getTipoBd().name().toLowerCase()
+                + "-" +
+                tipoBackup.name().toLowerCase();
+    }
+
 }
